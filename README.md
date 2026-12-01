@@ -55,14 +55,17 @@ Power BI, DAX, PowerPoint
 
 |File|Description|
 |-|-|
-|`Tailwind\_Traders.pbix`|Interactive Power BI report (open in Power BI Desktop)|
-|`tailwind\_traders.pptx`|22-slide executive presentation|
+|`Tailwind\_Traders.pdf`|PDF copy of the 22-slide executive presentation (viewable directly on GitHub)|
+|`Tailwind\_Traders.pptx`|Original PowerPoint version of the presentation|
+|`tailwind\_traders.pbix`|Interactive Power BI report (open in Power BI Desktop)|
 
 ## 
 
 ## How to View
 
-1. Download `Tailwind\_Traders.pbix` and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows only).
-2. Use the navigation buttons to move between pages, and the slicers to filter.
-3. Read `tailwind\_traders.pptx` for the full findings and recommendations.
+1. Read `Tailwind\_Traders.pdf` for the full findings and recommendations. It opens directly in the browser, and a `.pptx` version is also included.
+2. To explore the interactive report, download `tailwind\_traders.pbix` and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows only).
+3. In the report, use the navigation buttons to move between pages and the slicers to filter.
+
+
 
